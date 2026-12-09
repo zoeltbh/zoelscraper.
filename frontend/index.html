@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101114">
+  <title>ZoeScraper — Bulk Video ZIP</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <div class="mark">ZS</div>
+      <div><div class="brand">zoelscraper</div><div class="tag">PUBLIC VIDEO COLLECTOR</div></div>
+      <span class="pill">BETA</span>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow">COLLECT · PACKAGE · DOWNLOAD</div>
+      <h1>All your public videos.<br><span>One ZIP.</span></h1>
+      <p class="sub">Scan accessible pages on a public website, choose the direct video files you want, and bundle them into one archive.</p>
+    </section>
+
+    <section class="panel">
+      <label for="siteUrl">WEBSITE URL</label>
+      <div class="urlrow">
+        <input id="siteUrl" type="url" placeholder="https://example.com/videos" autocomplete="url">
+        <button id="scanBtn">Scan site <span>↗</span></button>
+      </div>
+      <p class="hint">Scans up to 15 pages on the same website. No account or browser extension needed.</p>
+    </section>
+
+    <section id="results" class="panel results hidden">
+      <div class="resulthead">
+        <div><div class="section-title">Found videos</div><div id="scanInfo" class="muted"></div></div>
+        <button id="selectAll" class="quiet">Select all</button>
+      </div>
+      <div id="videoList"></div>
+      <div class="bottomrow">
+        <span id="selectedCount" class="muted">0 selected</span>
+        <button id="zipBtn" disabled>Download ZIP ↓</button>
+      </div>
+    </section>
+
+    <div id="status" class="status" role="status" aria-live="polite"></div>
+
+    <footer>
+      <div>zoelscraper <span>·</span> Made for publicly accessible direct video files</div>
+      <p>Only download content you own or have permission to save. This tool does not bypass DRM, logins, paywalls, or protected streaming.</p>
+    </footer>
+  </main>
+  <script src="/config.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
